@@ -11,7 +11,7 @@
 
 >>[meritxell](https://github.com/4lexKy/meritxell) - Bot de telegram con utilidades (qr, descargas, pdfs, etc.) y chat con i.a. (conexion con Ollama)
 
->>[linux-config](https://github.com/4lexKy/linux-config) - Colección de configuraciones de servicios de Linux.
+>>[linux-configs](https://github.com/4lexKy/linux-configs) - Colección de configuraciones de servicios de Linux.
 
 - Wrappers para facilitar el uso de la terminal
 
