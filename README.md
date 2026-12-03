@@ -9,27 +9,27 @@
 
 >>[discloud](https://github.com/4lexKy/discloud) - Nube privada distribuida [en desarrollo]
 
->>[meritxell](https://github.com/4lexKy/meritxell) - Bot de telegram con utilidades (qr, descargas, pdfs, etc.) y chat con i.a. (conexion con Ollama)
+>>[meritxell](https://github.com/4lexKy/meritxell) - Bot de Telegram con utilidades (QR, descargas, PDFs, etc.) y chat con I.A. (conexion con Ollama)
 
 >>[linux-configs](https://github.com/4lexKy/linux-configs) - Colección de configuraciones de servicios de Linux.
 
 - Wrappers para facilitar el uso de la terminal
 
->>[termidocker](https://github.com/4lexKy/termidocker) - wrapper para ejecutar directamente comandos de docker junto a los de la terminal
+>>[termidocker](https://github.com/4lexKy/termidocker) - Wrapper para ejecutar directamente comandos de Docker junto a los de la terminal
 
 >>[velcpu](https://github.com/4lexKy/velcpu) - Modifica la velocidad de la CPU para maximizar el rendimiento dentro de una temperatura límite
 
->>[fire](https://github.com/4lexKy/fire) - Actualiza firefox-esr y lo ejecuta al mismo tiempo que sigue actualizando el resto del sistema
+>>[fire](https://github.com/4lexKy/fire) - Actualiza firefox y lo ejecuta al mismo tiempo que sigue actualizando el resto del sistema
 
 - Pequeños programas interesantes
 
->>[downyt](https://github.com/4lexKy/downyt) - Descargador de vídeos de youtube, wrapper de yt-dlp
+>>[downyt](https://github.com/4lexKy/downyt) - Descargador de vídeos de YouTube, wrapper de yt-dlp
 
 >>[downM4S](https://github.com/4lexKy/downM4S) - Descargador de vídeos m4s, gestiona automáticamente audio + vídeo y todos sus segmentos (requiere adaptar el script a cada web)
 
 >>[modoEstudio](https://github.com/4lexKy/modoEstudio) - Te avisa cada 15 minutos para que mires lejos y cuidar tu vista
 
->>[cuentaAtras](https://github.com/4lexKy/cuentaAtras) - Cuenta trás digital ascii para CLI
+>>[cuentaAtras](https://github.com/4lexKy/cuentaAtras) - Cuenta atrás digital ASCII en CLI
 
 - Colecciones de herramientas útiles
 
