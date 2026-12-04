@@ -1,4 +1,5 @@
-[Versión 0.0.3]: #
+[Versión 0.0.4]: #
+[Repositorio del perfil]: #
 # Hola, soy Alex
 
 ---
@@ -46,5 +47,9 @@
 
 - `Bash` para scripting
 - `C/C++` para el resto
+
+---
+
+Este es el repositorio de mi perfil, no dudes en contactarme o cotillear los proyectos
 
 ---
