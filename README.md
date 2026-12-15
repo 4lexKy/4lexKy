@@ -28,6 +28,8 @@
 
 >>[downM4S](https://github.com/4lexKy/downM4S) - Descargador de vídeos m4s, gestiona automáticamente audio + vídeo y todos sus segmentos (requiere adaptar el script a cada web)
 
+>>[furbo](https://github.com/4lexKy/furbo) - Detector CLI de baneos masivos de IPs por el fútbol en España
+
 >>[modoEstudio](https://github.com/4lexKy/modoEstudio) - Te avisa cada 15 minutos para que mires lejos y cuidar tu vista
 
 >>[cuentaAtras](https://github.com/4lexKy/cuentaAtras) - Cuenta atrás digital ASCII en CLI
