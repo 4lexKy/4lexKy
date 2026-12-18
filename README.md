@@ -1,4 +1,4 @@
-[Versión 0.0.4]: #
+[Versión 0.0.5]: #
 [Repositorio del perfil]: #
 # Hola, soy Alex
 
@@ -52,6 +52,6 @@
 
 ---
 
-Este es el repositorio de mi perfil, no dudes en contactarme o cotillear los proyectos
+Este es el repositorio de mi perfil, no dudes en contactarme o investigar mis proyectos
 
 ---
