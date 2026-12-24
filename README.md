@@ -36,7 +36,7 @@
 
 - Colecciones de herramientas útiles
 
->>[ls_plus](https://github.com/4lexKy/ls_plus) - Wrapers para usar ls con opciones interesantes
+>>[ls_plus](https://github.com/4lexKy/ls_plus) - Wrappers para usar ls con opciones interesantes
 
 >>[aux_plus](https://github.com/4lexKy/aux_plus) - Scripts útiles para el desarrollo en bash
 
